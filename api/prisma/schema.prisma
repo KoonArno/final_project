@@ -1,0 +1,134 @@
+// File: api/prisma/schema.prisma
+// (เวอร์ชันอัปเดต: เปลี่ยน class_sessions เป็น class_schedules เพื่อเก็บ "กฎ")
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model admins {
+  admin_id            Int         @id @default(autoincrement())
+  email               String      @unique @db.VarChar(100)
+  password_hash       String      @db.VarChar(255)
+  full_name           String?     @db.VarChar(100)
+  created_at          DateTime?   @default(now()) @db.Timestamptz(3)
+  // Relations
+  users               users[]
+  geofences           geofences[]
+  class_schedules     class_schedules[] // ⭐️ [แก้ไข]
+
+  @@map("admins")
+}
+
+model attendance_logs {
+  log_id              Int       @id @default(autoincrement())
+  user_id             Int
+  subject_id          Int?      
+
+  // --- ⭐️ [แก้ไข] เปลี่ยน session_id เป็น schedule_id ---
+  schedule_id         Int?      // ID ของ "กฎ" ตารางสอนที่ใช้เช็คอิน
+  // --- ⭐️ สิ้นสุดการแก้ไข ⭐️ ---
+
+  check_in_time       DateTime? @default(now()) @db.Timestamptz(3)
+  latitude            Float?    @db.DoublePrecision
+  longitude           Float?    @db.DoublePrecision
+  is_in_geofence      Boolean?
+  face_match_distance Float?    @db.DoublePrecision
+  image_url           String?   @db.VarChar(255)
+  
+  // Relations
+  subjects            subjects? @relation(fields: [subject_id], references: [subject_id], onDelete: SetNull)
+  users               users     @relation(fields: [user_id], references: [user_id], onDelete: Cascade, map: "attendance_logs_user_id_fkey") 
+
+  // --- ⭐️ [แก้ไข] Relation ---
+  class_schedules     class_schedules? @relation(fields: [schedule_id], references: [schedule_id], onDelete: SetNull)
+
+  @@index([user_id, check_in_time(sort: Desc)], map: "idx_attendance_user_time")
+  @@index([is_in_geofence], map: "idx_attendance_is_in_geofence")
+  @@index([subject_id], map: "idx_attendance_subject_id")
+  @@index([schedule_id], map: "idx_attendance_schedule_id") // ⭐️ [แก้ไข]
+  @@map("attendance_logs")
+}
+
+model geofences {
+  // (เหมือนเดิม... ไม่เปลี่ยนแปลง)
+  geofence_id         Int       @id @default(autoincrement())
+  name                String    @db.VarChar(100)
+  description         String?   @db.Text
+  center_latitude     Float     @db.DoublePrecision
+  center_longitude    Float     @db.DoublePrecision
+  radius_meters       Float     @db.DoublePrecision
+  is_active           Boolean?  @default(true)
+  created_at          DateTime? @default(now()) @db.Timestamptz(3)
+  created_by_admin_id Int?
+  admins              admins?   @relation(fields: [created_by_admin_id], references: [admin_id], onDelete: SetNull, map: "geofences_created_by_admin_id_fkey")
+  @@index([is_active], map: "idx_geofences_active")
+  @@index([center_latitude, center_longitude], map: "idx_geofences_latlng")
+  @@map("geofences")
+}
+
+model subjects {
+  subject_id    Int       @id @default(autoincrement())
+  code          String    @unique @db.VarChar(50) 
+  name          String    @db.VarChar(150) 
+  description   String?   @db.Text
+  is_active     Boolean?  @default(true)
+  created_at    DateTime? @default(now()) @db.Timestamptz(3)
+
+  // Relations
+  attendance_logs attendance_logs[]
+  users           users[]           @relation("UserSubjects")
+
+  // --- ⭐️ [แก้ไข] Relation ---
+  class_schedules class_schedules[] // 1 วิชามีได้หลาย "กฎ" ตารางสอน
+  
+  @@map("subjects")
+}
+
+// --- ⭐️ [แก้ไข] ตาราง "กฎ" ตารางสอน ⭐️ ---
+model class_schedules {
+  schedule_id   Int       @id @default(autoincrement())
+  subject_id    Int       // ID ของวิชา
+  
+  // --- [แก้ไข] คอลัมน์สำหรับ "กฎ" ---
+  day_of_week   Int       // ⭐️ วันในสัปดาห์ (0 = Sunday, 1 = Monday, ..., 6 = Saturday)
+  start_time    String    @db.VarChar(5) // ⭐️ เวลาเริ่ม เช่น "09:00"
+  end_time      String    @db.VarChar(5) // ⭐️ เวลาจบ เช่น "11:00"
+  start_date    DateTime  @db.Date // ⭐️ วันที่เริ่มบังคับใช้ "กฎ" นี้ (เช่น วันเปิดเทอม)
+  end_date      DateTime  @db.Date // ⭐️ วันที่สิ้นสุด "กฎ" นี้ (เช่น วันปิดเทอม)
+  // --- สิ้นสุดการแก้ไขคอลัมน์ ---
+
+  is_active     Boolean?  @default(true)
+  created_at    DateTime? @default(now()) @db.Timestamptz(3)
+  created_by_admin_id Int?
+  
+  // Relations
+  subjects        subjects  @relation(fields: [subject_id], references: [subject_id], onDelete: Cascade)
+  admins          admins?   @relation(fields: [created_by_admin_id], references: [admin_id], onDelete: SetNull)
+  attendance_logs attendance_logs[] 
+
+  @@index([subject_id, day_of_week, is_active], map: "idx_schedule_subject_day_active")
+  @@map("class_schedules") // ⭐️ [แก้ไข] ชื่อตาราง
+}
+// --- ⭐️ สิ้นสุดตาราง ⭐️ ---
+
+model users {
+  // (เหมือนเดิม... ไม่เปลี่ยนแปลง)
+  user_id               Int       @id @default(autoincrement())
+  username              String    @unique @db.VarChar(50)
+  password_hash         String    @db.VarChar(255)
+  full_name             String    @db.VarChar(100)
+  face_embedding        String?   @db.Text
+  is_active             Boolean?  @default(true)
+  created_at            DateTime? @default(now()) @db.Timestamptz(3)
+  created_by_admin_id   Int?
+  admins                admins?   @relation(fields: [created_by_admin_id], references: [admin_id], onDelete: SetNull, map: "users_created_by_admin_id_fkey")
+  attendance_logs       attendance_logs[]
+  subjects              subjects[] @relation("UserSubjects")
+  @@index([is_active], map: "idx_users_is_active")
+  @@map("users")
+}

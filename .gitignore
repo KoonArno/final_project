@@ -1,0 +1,113 @@
+# ============================================================
+# .gitignore — Face Attendance System (Monorepo)
+# Components: ai/ (Python), api/ (Node.js), mobile/ (Flutter), web/ (Node.js)
+# ============================================================
+
+# ---------------------- OS Generated ----------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------------------- IDE / Editor ----------------------
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==================== Python (ai/) ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+*.whl
+venv/
+.venv/
+env/
+.Python
+pip-log.txt
+
+# ==================== Node.js (api/, web/) ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.pnp.*
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# ==================== Flutter / Dart (mobile/) ====================
+# Dart tool & pub
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins-dependencies
+
+# Build artifacts
+**/build/
+/coverage/
+
+# Doc
+**/doc/api/
+
+# iOS
+**/ios/Flutter/.last_build_id
+
+# Android Studio
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Misc Flutter
+*.iml
+migrate_working_dir/
+
+# ==================== Docker ====================
+# Docker compose overrides (ถ้ามี local override)
+docker-compose.override.yml
+
+# ==================== Environment Variables ====================
+.env
+.env.*
+!.env.example
+
+# ==================== Uploads / User Data ====================
+# ห้าม push ข้อมูลส่วนตัว/รูปภาพ user ขึ้น Git
+uploads/
+*.sqlite
+*.sqlite3
+
+# ==================== Logs ====================
+*.log
+logs/
+
+# ==================== Misc ====================
+*.class
+*.swp
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+coverage/
+.cache/
+tmp/
+temp/
