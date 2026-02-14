@@ -1,0 +1,598 @@
+﻿{
+    "oldRoot":  "d:\\face-attendance-system\\face-attendance-system",
+    "newRoot":  "d:\\final_project",
+    "excludedPatterns":  [
+                             "\\.git\\",
+                             "\\node_modules\\",
+                             "\\.dart_tool\\",
+                             "\\build\\",
+                             "\\ios\\Pods\\",
+                             "\\ios\\Flutter\\ephemeral\\",
+                             "\\macos\\Flutter\\ephemeral\\",
+                             "\\linux\\flutter\\ephemeral\\",
+                             "\\windows\\flutter\\ephemeral\\",
+                             "\\android\\.gradle\\",
+                             "\\.idea\\"
+                         ],
+    "counts":  {
+                   "oldFiles":  176,
+                   "newFiles":  69,
+                   "onlyOld":  109,
+                   "onlyNew":  2,
+                   "common":  67,
+                   "changed":  59
+               },
+    "onlyInOld":  {
+                      "byTopLevel":  {
+                                         "Path":  "mobile",
+                                         "Count":  109
+                                     },
+                      "bySecondLevel":  [
+                                            {
+                                                "Path":  "mobile/ios",
+                                                "Count":  39
+                                            },
+                                            {
+                                                "Path":  "mobile/macos",
+                                                "Count":  27
+                                            },
+                                            {
+                                                "Path":  "mobile/windows",
+                                                "Count":  16
+                                            },
+                                            {
+                                                "Path":  "mobile/linux",
+                                                "Count":  10
+                                            },
+                                            {
+                                                "Path":  "mobile/web",
+                                                "Count":  7
+                                            },
+                                            {
+                                                "Path":  "mobile/android",
+                                                "Count":  6
+                                            },
+                                            {
+                                                "Path":  "mobile/lib",
+                                                "Count":  1
+                                            },
+                                            {
+                                                "Path":  "mobile\\README.md",
+                                                "Count":  1
+                                            },
+                                            {
+                                                "Path":  "mobile\\mobile.iml",
+                                                "Count":  1
+                                            },
+                                            {
+                                                "Path":  "mobile/test",
+                                                "Count":  1
+                                            }
+                                        ],
+                      "files":  [
+                                    "mobile\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java",
+                                    "mobile\\android\\gradle\\wrapper\\gradle-wrapper.jar",
+                                    "mobile\\android\\gradlew",
+                                    "mobile\\android\\gradlew.bat",
+                                    "mobile\\android\\local.properties",
+                                    "mobile\\android\\mobile_android.iml",
+                                    "mobile\\ios\\.gitignore",
+                                    "mobile\\ios\\Flutter\\AppFrameworkInfo.plist",
+                                    "mobile\\ios\\Flutter\\Debug.xcconfig",
+                                    "mobile\\ios\\Flutter\\Release.xcconfig",
+                                    "mobile\\ios\\Runner.xcodeproj\\project.pbxproj",
+                                    "mobile\\ios\\Runner.xcodeproj\\project.xcworkspace\\contents.xcworkspacedata",
+                                    "mobile\\ios\\Runner.xcodeproj\\project.xcworkspace\\xcshareddata\\IDEWorkspaceChecks.plist",
+                                    "mobile\\ios\\Runner.xcodeproj\\project.xcworkspace\\xcshareddata\\WorkspaceSettings.xcsettings",
+                                    "mobile\\ios\\Runner.xcodeproj\\xcshareddata\\xcschemes\\Runner.xcscheme",
+                                    "mobile\\ios\\Runner.xcworkspace\\contents.xcworkspacedata",
+                                    "mobile\\ios\\Runner.xcworkspace\\xcshareddata\\IDEWorkspaceChecks.plist",
+                                    "mobile\\ios\\Runner.xcworkspace\\xcshareddata\\WorkspaceSettings.xcsettings",
+                                    "mobile\\ios\\Runner\\AppDelegate.swift",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Contents.json",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-1024x1024@1x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@1x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@3x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@1x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@3x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@1x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@3x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@3x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@1x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-83.5x83.5@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\Contents.json",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@2x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@3x.png",
+                                    "mobile\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\README.md",
+                                    "mobile\\ios\\Runner\\Base.lproj\\LaunchScreen.storyboard",
+                                    "mobile\\ios\\Runner\\Base.lproj\\Main.storyboard",
+                                    "mobile\\ios\\Runner\\Info.plist",
+                                    "mobile\\ios\\Runner\\Runner-Bridging-Header.h",
+                                    "mobile\\ios\\RunnerTests\\RunnerTests.swift",
+                                    "mobile\\lib\\main.dart",
+                                    "mobile\\linux\\.gitignore",
+                                    "mobile\\linux\\CMakeLists.txt",
+                                    "mobile\\linux\\flutter\\CMakeLists.txt",
+                                    "mobile\\linux\\flutter\\generated_plugin_registrant.cc",
+                                    "mobile\\linux\\flutter\\generated_plugin_registrant.h",
+                                    "mobile\\linux\\flutter\\generated_plugins.cmake",
+                                    "mobile\\linux\\runner\\CMakeLists.txt",
+                                    "mobile\\linux\\runner\\main.cc",
+                                    "mobile\\linux\\runner\\my_application.cc",
+                                    "mobile\\linux\\runner\\my_application.h",
+                                    "mobile\\macos\\.gitignore",
+                                    "mobile\\macos\\Flutter\\Flutter-Debug.xcconfig",
+                                    "mobile\\macos\\Flutter\\Flutter-Release.xcconfig",
+                                    "mobile\\macos\\Runner.xcodeproj\\project.pbxproj",
+                                    "mobile\\macos\\Runner.xcodeproj\\project.xcworkspace\\xcshareddata\\IDEWorkspaceChecks.plist",
+                                    "mobile\\macos\\Runner.xcodeproj\\xcshareddata\\xcschemes\\Runner.xcscheme",
+                                    "mobile\\macos\\Runner.xcworkspace\\contents.xcworkspacedata",
+                                    "mobile\\macos\\Runner.xcworkspace\\xcshareddata\\IDEWorkspaceChecks.plist",
+                                    "mobile\\macos\\Runner\\AppDelegate.swift",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_1024.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_128.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_16.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_256.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_32.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_512.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_64.png",
+                                    "mobile\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Contents.json",
+                                    "mobile\\macos\\Runner\\Base.lproj\\MainMenu.xib",
+                                    "mobile\\macos\\Runner\\Configs\\AppInfo.xcconfig",
+                                    "mobile\\macos\\Runner\\Configs\\Debug.xcconfig",
+                                    "mobile\\macos\\Runner\\Configs\\Release.xcconfig",
+                                    "mobile\\macos\\Runner\\Configs\\Warnings.xcconfig",
+                                    "mobile\\macos\\Runner\\DebugProfile.entitlements",
+                                    "mobile\\macos\\Runner\\Info.plist",
+                                    "mobile\\macos\\Runner\\MainFlutterWindow.swift",
+                                    "mobile\\macos\\Runner\\Release.entitlements",
+                                    "mobile\\macos\\RunnerTests\\RunnerTests.swift",
+                                    "mobile\\mobile.iml",
+                                    "mobile\\README.md",
+                                    "mobile\\test\\widget_test.dart",
+                                    "mobile\\web\\favicon.png",
+                                    "mobile\\web\\icons\\Icon-192.png",
+                                    "mobile\\web\\icons\\Icon-512.png",
+                                    "mobile\\web\\icons\\Icon-maskable-192.png",
+                                    "mobile\\web\\icons\\Icon-maskable-512.png",
+                                    "mobile\\web\\index.html",
+                                    "mobile\\web\\manifest.json",
+                                    "mobile\\windows\\.gitignore",
+                                    "mobile\\windows\\CMakeLists.txt",
+                                    "mobile\\windows\\flutter\\CMakeLists.txt",
+                                    "mobile\\windows\\flutter\\generated_plugin_registrant.h",
+                                    "mobile\\windows\\runner\\CMakeLists.txt",
+                                    "mobile\\windows\\runner\\flutter_window.cpp",
+                                    "mobile\\windows\\runner\\flutter_window.h",
+                                    "mobile\\windows\\runner\\main.cpp",
+                                    "mobile\\windows\\runner\\resource.h",
+                                    "mobile\\windows\\runner\\resources\\app_icon.ico",
+                                    "mobile\\windows\\runner\\runner.exe.manifest",
+                                    "mobile\\windows\\runner\\Runner.rc",
+                                    "mobile\\windows\\runner\\utils.cpp",
+                                    "mobile\\windows\\runner\\utils.h",
+                                    "mobile\\windows\\runner\\win32_window.cpp",
+                                    "mobile\\windows\\runner\\win32_window.h"
+                                ]
+                  },
+    "onlyInNew":  {
+                      "byTopLevel":  [
+                                         {
+                                             "Path":  "README.md",
+                                             "Count":  1
+                                         },
+                                         {
+                                             "Path":  "api",
+                                             "Count":  1
+                                         }
+                                     ],
+                      "files":  [
+                                    "api\\.env",
+                                    "README.md"
+                                ]
+                  },
+    "changed":  {
+                    "byTopLevel":  [
+                                       {
+                                           "Path":  "mobile",
+                                           "Count":  29
+                                       },
+                                       {
+                                           "Path":  "web",
+                                           "Count":  17
+                                       },
+                                       {
+                                           "Path":  "api",
+                                           "Count":  7
+                                       },
+                                       {
+                                           "Path":  "ai",
+                                           "Count":  4
+                                       },
+                                       {
+                                           "Path":  ".gitignore",
+                                           "Count":  1
+                                       },
+                                       {
+                                           "Path":  "docker-compose.yml",
+                                           "Count":  1
+                                       }
+                                   ],
+                    "files":  [
+                                  {
+                                      "Rel":  ".gitignore",
+                                      "Type":  "size",
+                                      "OldSize":  267,
+                                      "NewSize":  2035
+                                  },
+                                  {
+                                      "Rel":  "ai\\.dockerignore",
+                                      "Type":  "size",
+                                      "OldSize":  21,
+                                      "NewSize":  23
+                                  },
+                                  {
+                                      "Rel":  "ai\\app.py",
+                                      "Type":  "size",
+                                      "OldSize":  10902,
+                                      "NewSize":  11130
+                                  },
+                                  {
+                                      "Rel":  "ai\\Dockerfile",
+                                      "Type":  "size",
+                                      "OldSize":  1109,
+                                      "NewSize":  1142
+                                  },
+                                  {
+                                      "Rel":  "ai\\requirements.txt",
+                                      "Type":  "size",
+                                      "OldSize":  102,
+                                      "NewSize":  110
+                                  },
+                                  {
+                                      "Rel":  "api\\.dockerignore",
+                                      "Type":  "size",
+                                      "OldSize":  17,
+                                      "NewSize":  18
+                                  },
+                                  {
+                                      "Rel":  "api\\.gitignore",
+                                      "Type":  "size",
+                                      "OldSize":  551,
+                                      "NewSize":  582
+                                  },
+                                  {
+                                      "Rel":  "api\\Dockerfile",
+                                      "Type":  "size",
+                                      "OldSize":  515,
+                                      "NewSize":  537
+                                  },
+                                  {
+                                      "Rel":  "api\\package.json",
+                                      "Type":  "size",
+                                      "OldSize":  780,
+                                      "NewSize":  815
+                                  },
+                                  {
+                                      "Rel":  "api\\package-lock.json",
+                                      "Type":  "size",
+                                      "OldSize":  70037,
+                                      "NewSize":  71955
+                                  },
+                                  {
+                                      "Rel":  "api\\prisma\\schema.prisma",
+                                      "Type":  "size",
+                                      "OldSize":  6267,
+                                      "NewSize":  6400
+                                  },
+                                  {
+                                      "Rel":  "api\\server.js",
+                                      "Type":  "size",
+                                      "OldSize":  50561,
+                                      "NewSize":  51690
+                                  },
+                                  {
+                                      "Rel":  "docker-compose.yml",
+                                      "Type":  "size",
+                                      "OldSize":  1584,
+                                      "NewSize":  1641
+                                  },
+                                  {
+                                      "Rel":  "mobile\\.flutter-plugins-dependencies",
+                                      "Type":  "size",
+                                      "OldSize":  12105,
+                                      "NewSize":  11900
+                                  },
+                                  {
+                                      "Rel":  "mobile\\.gitignore",
+                                      "Type":  "size",
+                                      "OldSize":  703,
+                                      "NewSize":  748
+                                  },
+                                  {
+                                      "Rel":  "mobile\\.metadata",
+                                      "Type":  "size",
+                                      "OldSize":  1706,
+                                      "NewSize":  1751
+                                  },
+                                  {
+                                      "Rel":  "mobile\\analysis_options.yaml",
+                                      "Type":  "size",
+                                      "OldSize":  1420,
+                                      "NewSize":  1448
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\.gitignore",
+                                      "Type":  "size",
+                                      "OldSize":  253,
+                                      "NewSize":  267
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\build.gradle.kts",
+                                      "Type":  "size",
+                                      "OldSize":  1384,
+                                      "NewSize":  1428
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\debug\\AndroidManifest.xml",
+                                      "Type":  "size",
+                                      "OldSize":  378,
+                                      "NewSize":  385
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\AndroidManifest.xml",
+                                      "Type":  "size",
+                                      "OldSize":  2282,
+                                      "NewSize":  2337
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\kotlin\\com\\example\\mobile\\MainActivity.kt",
+                                      "Type":  "size",
+                                      "OldSize":  120,
+                                      "NewSize":  125
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\res\\drawable\\launch_background.xml",
+                                      "Type":  "size",
+                                      "OldSize":  434,
+                                      "NewSize":  446
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\res\\drawable-v21\\launch_background.xml",
+                                      "Type":  "size",
+                                      "OldSize":  438,
+                                      "NewSize":  450
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\res\\values\\styles.xml",
+                                      "Type":  "size",
+                                      "OldSize":  996,
+                                      "NewSize":  1014
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\res\\values-night\\styles.xml",
+                                      "Type":  "size",
+                                      "OldSize":  995,
+                                      "NewSize":  1013
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\main\\res\\xml\\file_paths.xml",
+                                      "Type":  "size",
+                                      "OldSize":  156,
+                                      "NewSize":  159
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\app\\src\\profile\\AndroidManifest.xml",
+                                      "Type":  "size",
+                                      "OldSize":  378,
+                                      "NewSize":  385
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\build.gradle.kts",
+                                      "Type":  "size",
+                                      "OldSize":  537,
+                                      "NewSize":  561
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\gradle.properties",
+                                      "Type":  "size",
+                                      "OldSize":  234,
+                                      "NewSize":  239
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\gradle\\wrapper\\gradle-wrapper.properties",
+                                      "Type":  "size",
+                                      "OldSize":  201,
+                                      "NewSize":  206
+                                  },
+                                  {
+                                      "Rel":  "mobile\\android\\settings.gradle.kts",
+                                      "Type":  "size",
+                                      "OldSize":  770,
+                                      "NewSize":  796
+                                  },
+                                  {
+                                      "Rel":  "mobile\\ios\\Flutter\\flutter_export_environment.sh",
+                                      "Type":  "size",
+                                      "OldSize":  552,
+                                      "NewSize":  565
+                                  },
+                                  {
+                                      "Rel":  "mobile\\ios\\Flutter\\Generated.xcconfig",
+                                      "Type":  "size",
+                                      "OldSize":  522,
+                                      "NewSize":  536
+                                  },
+                                  {
+                                      "Rel":  "mobile\\ios\\Runner\\GeneratedPluginRegistrant.h",
+                                      "Type":  "size",
+                                      "OldSize":  378,
+                                      "NewSize":  397
+                                  },
+                                  {
+                                      "Rel":  "mobile\\ios\\Runner\\GeneratedPluginRegistrant.m",
+                                      "Type":  "size",
+                                      "OldSize":  2416,
+                                      "NewSize":  2486
+                                  },
+                                  {
+                                      "Rel":  "mobile\\lib\\RegisterFacePage.dart",
+                                      "Type":  "size",
+                                      "OldSize":  25082,
+                                      "NewSize":  25770
+                                  },
+                                  {
+                                      "Rel":  "mobile\\macos\\Flutter\\GeneratedPluginRegistrant.swift",
+                                      "Type":  "size",
+                                      "OldSize":  772,
+                                      "NewSize":  792
+                                  },
+                                  {
+                                      "Rel":  "mobile\\pubspec.lock",
+                                      "Type":  "size",
+                                      "OldSize":  22854,
+                                      "NewSize":  23622
+                                  },
+                                  {
+                                      "Rel":  "mobile\\pubspec.yaml",
+                                      "Type":  "size",
+                                      "OldSize":  4021,
+                                      "NewSize":  4117
+                                  },
+                                  {
+                                      "Rel":  "mobile\\windows\\flutter\\generated_plugin_registrant.cc",
+                                      "Type":  "size",
+                                      "OldSize":  681,
+                                      "NewSize":  701
+                                  },
+                                  {
+                                      "Rel":  "mobile\\windows\\flutter\\generated_plugins.cmake",
+                                      "Type":  "size",
+                                      "OldSize":  816,
+                                      "NewSize":  842
+                                  },
+                                  {
+                                      "Rel":  "web\\.dockerignore",
+                                      "Type":  "size",
+                                      "OldSize":  23,
+                                      "NewSize":  25
+                                  },
+                                  {
+                                      "Rel":  "web\\.gitignore",
+                                      "Type":  "size",
+                                      "OldSize":  368,
+                                      "NewSize":  396
+                                  },
+                                  {
+                                      "Rel":  "web\\Dockerfile",
+                                      "Type":  "size",
+                                      "OldSize":  134,
+                                      "NewSize":  145
+                                  },
+                                  {
+                                      "Rel":  "web\\package.json",
+                                      "Type":  "size",
+                                      "OldSize":  1137,
+                                      "NewSize":  1184
+                                  },
+                                  {
+                                      "Rel":  "web\\package-lock.json",
+                                      "Type":  "size",
+                                      "OldSize":  695964,
+                                      "NewSize":  714392
+                                  },
+                                  {
+                                      "Rel":  "web\\public\\index.html",
+                                      "Type":  "size",
+                                      "OldSize":  496,
+                                      "NewSize":  511
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\AdminLayout.js",
+                                      "Type":  "size",
+                                      "OldSize":  4142,
+                                      "NewSize":  4251
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\App.js",
+                                      "Type":  "size",
+                                      "OldSize":  2405,
+                                      "NewSize":  2476
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\AttendanceLogPage.js",
+                                      "Type":  "size",
+                                      "OldSize":  10720,
+                                      "NewSize":  10981
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\auth.js",
+                                      "Type":  "size",
+                                      "OldSize":  1231,
+                                      "NewSize":  1275
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\DashboardHome.js",
+                                      "Type":  "size",
+                                      "OldSize":  3611,
+                                      "NewSize":  3717
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\DashboardPage.js",
+                                      "Type":  "size",
+                                      "OldSize":  2740,
+                                      "NewSize":  2809
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\GeofenceManagement.js",
+                                      "Type":  "size",
+                                      "OldSize":  8560,
+                                      "NewSize":  8740
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\index.js",
+                                      "Type":  "size",
+                                      "OldSize":  548,
+                                      "NewSize":  566
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\LoginPage.js",
+                                      "Type":  "size",
+                                      "OldSize":  3735,
+                                      "NewSize":  3838
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\theme.js",
+                                      "Type":  "size",
+                                      "OldSize":  759,
+                                      "NewSize":  794
+                                  },
+                                  {
+                                      "Rel":  "web\\src\\UserManagement.js",
+                                      "Type":  "size",
+                                      "OldSize":  12435,
+                                      "NewSize":  12794
+                                  }
+                              ]
+                },
+    "critical":  {
+                     "onlyOld":  {
+
+                                 },
+                     "onlyNew":  {
+
+                                 },
+                     "changed":  {
+                                     "Rel":  "docker-compose.yml",
+                                     "Type":  "size",
+                                     "OldSize":  1584,
+                                     "NewSize":  1641
+                                 }
+                 }
+}

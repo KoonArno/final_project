@@ -1,0 +1,24 @@
+﻿{
+    "counts":  {
+                   "old":  176,
+                   "new":  70,
+                   "onlyOld":  109,
+                   "onlyNew":  3,
+                   "common":  67,
+                   "sizeChanged":  59,
+                   "realTextDiff":  3
+               },
+    "realDiffFiles":  [
+                          ".gitignore",
+                          "mobile\\.flutter-plugins-dependencies",
+                          "mobile\\pubspec.lock"
+                      ],
+    "onlyNewFiles":  [
+                         "api\\.env",
+                         "comparison_report.json",
+                         "README.md"
+                     ],
+    "keyMissingFromNew":  {
+
+                          }
+}
